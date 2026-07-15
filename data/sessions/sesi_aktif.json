@@ -1,0 +1,999 @@
+{
+    "rubrik": [
+        {
+            "id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "nama": "Kesesuaian Tema",
+            "bobot_persen": 25.0
+        },
+        {
+            "id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "nama": "Gagasan & Penyampaian Cerita / Storytelling",
+            "bobot_persen": 20.0
+        },
+        {
+            "id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "nama": "Kreativitas & Sinematografi",
+            "bobot_persen": 20.0
+        },
+        {
+            "id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "nama": "Editing & Pascaproduksi",
+            "bobot_persen": 20.0
+        },
+        {
+            "id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "nama": "Audio dan hak cipta",
+            "bobot_persen": 15.0
+        }
+    ],
+    "peserta": [
+        {
+            "id": "a953167d-2998-4880-80c8-68a9a4cec2b3",
+            "nama": "I MADE KRISNA BAYU",
+            "judul_video": "https://drive.google.com/file/d/1UjMfrFguIfLx6bY5KdymATvDZWN1L4oN/view?usp=drivesdk",
+            "nomor_urut": 1
+        },
+        {
+            "id": "4ccbd884-2b38-4506-bbbf-d2c8870a78ff",
+            "nama": "I GUSTI AYU KADEK VIRA KANIA PUTRI",
+            "judul_video": "https://drive.google.com/file/d/1I2dHt4BK3omUrOBqW-st8aRxFplnVTIb/view?usp=drivesdk",
+            "nomor_urut": 2
+        },
+        {
+            "id": "e0c3774b-2126-42de-bb29-a8ed431f5143",
+            "nama": "I WAYAN SUADRA",
+            "judul_video": "https://drive.google.com/drive/folders/1PY6Oj7I_zUxwUb8QPtTnd5Cqs-kgBg4a",
+            "nomor_urut": 3
+        },
+        {
+            "id": "e7f9bb5a-ac7c-4102-90d9-dde1901a4277",
+            "nama": "NI LUH KOMANG AYUNDA KIRANA",
+            "judul_video": "https://drive.google.com/file/d/1dayCwLwmsH2XRMqjn4Ed1u4Hx78iVbXr/view?usp=sharing",
+            "nomor_urut": 4
+        },
+        {
+            "id": "44e391cc-6c06-47f2-9324-6e3d59ae57de",
+            "nama": "I Made Adi Sutrisna",
+            "judul_video": "https://drive.google.com/file/d/1w2ZthhIj_kB3mv8G_ycqKweY0oXiBOvU/view?usp=drivesdk",
+            "nomor_urut": 5
+        },
+        {
+            "id": "b3524912-5188-4936-91a8-3be359523151",
+            "nama": "Ni Made Anggina",
+            "judul_video": "Perkembangan Perpustakaan Budaya Baca dan Literasi di Tabanan",
+            "nomor_urut": 6
+        },
+        {
+            "id": "bcd6c2a6-0d1b-4146-ba5c-16604cfe3c48",
+            "nama": "Ni Luh Putu Pitalokasari,S.Pd",
+            "judul_video": "https://drive.google.com/file/d/1MFHn5PFdyzQyawHM2bt2jhU_Pfz7AiGu/view?usp=sharing",
+            "nomor_urut": 7
+        },
+        {
+            "id": "e1dec6cb-985e-41ca-999a-50f9626117ea",
+            "nama": "Luh Putu Sridewi S IPust",
+            "judul_video": "https://drive.google.com/file/d/1rbp3EloidLV65L9PpUzrFiWWzuuNf4B3/view?usp=drivesdk",
+            "nomor_urut": 8
+        },
+        {
+            "id": "810db176-b543-41bf-aabd-886e2b205401",
+            "nama": "I Wayan Ari Ardi Wirawan",
+            "judul_video": "https://drive.google.com/file/d/1kiy9rccfvmVeszszgGb2e6aJnr--lXKh/view?usp=drivesdk",
+            "nomor_urut": 9
+        },
+        {
+            "id": "70170289-f726-4859-ba59-7e0dfc7ee3b4",
+            "nama": "Ni Wayan Sekarini",
+            "judul_video": "https://drive.google.com/drive/folders/1x1wWNFgz1bnL9QFCMwDTlISzZk9GcrnT",
+            "nomor_urut": 10
+        },
+        {
+            "id": "ba8e54ac-0b36-4b64-94af-ae0a19897b23",
+            "nama": "NI GUSTI AYU PUTU DIANI",
+            "judul_video": "https://drive.google.com/file/d/1ePruXPA_RtJ4ygnrD9tI_TMI3lprDryo/view?usp=drivesdk",
+            "nomor_urut": 11
+        },
+        {
+            "id": "36883688-185c-48d5-acaf-72153aec0710",
+            "nama": "I Nyoman Riawan",
+            "judul_video": "https://drive.google.com/file/d/1uCKhtRG85Xv8kDvFQY29ee5nOlxsGt1x/view?usp=drivesdk",
+            "nomor_urut": 12
+        },
+        {
+            "id": "f0ccda90-dc81-4864-bb0e-aeee59537a78",
+            "nama": "Ni Made Anggina",
+            "judul_video": "https://drive.google.com/file/d/1AwIqQljiJOS2MlgnFNQw6hBki2LGLhy6/view?usp=drivesdk",
+            "nomor_urut": 13
+        },
+        {
+            "id": "364e527f-f871-4ea9-bf92-c082b67a1130",
+            "nama": "Mitha Nurdinia",
+            "judul_video": "https://drive.google.com/drive/folders/1ot6FBRIRzRrtQ35KhoBg7IA7ZxviOBuZ",
+            "nomor_urut": 14
+        },
+        {
+            "id": "f1e397d0-e41a-4768-a40c-31b0de89f70e",
+            "nama": "DESAK KOMANG RATIH ANDAYANI",
+            "judul_video": "https://drive.google.com/file/d/1qTHUcyRAVRJZ5TlLIrs8DCJRmLJ7CaUv/view?usp=drive_link",
+            "nomor_urut": 15
+        },
+        {
+            "id": "a560d266-826d-4128-b768-2ef5ce02570a",
+            "nama": "LUH ARI PARWATI",
+            "judul_video": "https://drive.google.com/file/d/186iANlwghmnDmam19JkE6SbNKyzBoyte/view?usp=drivesdk",
+            "nomor_urut": 16
+        },
+        {
+            "id": "7095cec5-ecac-4c04-b74c-eec267c899cf",
+            "nama": "Ni Putu Eka Jayanti",
+            "judul_video": "https://drive.google.com/file/d/1RgjVdn0_uX9eRVWCg24WPOWYGWTIeRDO/view?usp=sharing",
+            "nomor_urut": 17
+        },
+        {
+            "id": "65827380-382f-4771-b592-18f507df67cc",
+            "nama": "Ni Made Erma Supriyanthi, S.Pd",
+            "judul_video": "https://drive.google.com/drive/folders/1-uChAnowfmqkelxDoV_6swBcmC8xam7r?usp=drive_link",
+            "nomor_urut": 18
+        },
+        {
+            "id": "1d6e254e-df75-43e8-981a-917d82801764",
+            "nama": "Ni Wayan Ayu Pramesti Putri, S.Pd",
+            "judul_video": "https://drive.google.com/file/d/1LejMtR_wwxinckBeo3a8fA4IoVYB7oPE/view?usp=drive_link",
+            "nomor_urut": 19
+        },
+        {
+            "id": "b3a88bd2-4db2-4d3d-8d78-10791916fe72",
+            "nama": "I PUTU JULIARTHAWAN",
+            "judul_video": "https://drive.google.com/file/d/1lOsTChXE2-FTWg-yqQUczxTaamH4T17e/view?usp=sharing",
+            "nomor_urut": 20
+        },
+        {
+            "id": "2ddff2e0-297f-461b-a58d-60a6142cdebf",
+            "nama": "Ni Putu Dian Primasari, S.Pd.,M.Pd.",
+            "judul_video": "https://drive.google.com/file/d/1wBfBu6a93e1f_YnA1jKfvEWQNn1fmWeU/view?usp=drivesdk",
+            "nomor_urut": 21
+        },
+        {
+            "id": "2c5122e7-a87b-44e3-925d-14309f872b15",
+            "nama": "Ni Nyoman Renayanti",
+            "judul_video": "https://drive.google.com/file/d/1xjsQS4c8o_fO49h5ZQHAJi7d2XFvlt7e/view?usp=sharing",
+            "nomor_urut": 22
+        },
+        {
+            "id": "bd30fb26-7664-485d-96a2-12dfa0b1b192",
+            "nama": "Wayan Eni Risnayanti",
+            "judul_video": "https://drive.google.com/file/d/1t-GpuLQ-VPvqxij3wNGOLWEVTbX7dwkZ/view?usp=drivesdk",
+            "nomor_urut": 23
+        },
+        {
+            "id": "69a227ff-0744-48c4-bcfa-a04553803149",
+            "nama": "NI WAYAN LINDA JAYANTHI",
+            "judul_video": "https://drive.google.com/file/d/1Tg7QK10bB9Vzipn6WvTjyOH12jU4m-RE/view?usp=sharing",
+            "nomor_urut": 24
+        },
+        {
+            "id": "f8b2d4ba-e280-4f0d-98e5-373a3df38f97",
+            "nama": "Ni Putu Cening Meindari Putri",
+            "judul_video": "https://drive.google.com/file/d/1UuMtThob7ZuhcUIvMD3bXVJIS-U8uhQL/view?usp=drive_link",
+            "nomor_urut": 25
+        },
+        {
+            "id": "50e14959-22f8-4daa-b0fc-d63b9246a50c",
+            "nama": "Ayu Agustini",
+            "judul_video": "https://drive.google.com/file/d/1MQDfeD5k4RG9HawUReccv-kKA5lW2Dm7/view?usp=sharing",
+            "nomor_urut": 26
+        },
+        {
+            "id": "ef53a6d1-b2df-490b-80b9-e34d1c4f2280",
+            "nama": "Ni Luh Made Sari Rahayu Mirahadi",
+            "judul_video": "https://drive.google.com/file/d/1Bp34v4TPonxi5XmbiOdW0auV9p9lbEOD/view?usp=sharing",
+            "nomor_urut": 27
+        },
+        {
+            "id": "394b1fb9-4eda-40a6-936f-4ca09baa69ed",
+            "nama": "Ni Luh Putu Nika Yuni Antini",
+            "judul_video": "https://drive.google.com/drive/folders/1ybxPwd9Gh78HHPRhFauaohVWTL29pwdB?usp=sharing",
+            "nomor_urut": 28
+        },
+        {
+            "id": "12c1c0aa-beca-4455-819b-7d621f2c2c4f",
+            "nama": "NI NYOMAN INTAN DAMAYANTI",
+            "judul_video": "https://drive.google.com/drive/folders/1kOj9-h6mWzPdtDixWjGX-QGwsoG02DbT?usp=sharing",
+            "nomor_urut": 29
+        },
+        {
+            "id": "094e9f68-f3fc-4279-9aba-2f2a1fcce5ca",
+            "nama": "ANAK AGUNG SAGUNG INTAN DWICAHYANI",
+            "judul_video": "https://drive.google.com/drive/folders/1KyK9TyiTWaCqXjPV4txsR9sQz0q9ocBS",
+            "nomor_urut": 30
+        },
+        {
+            "id": "c365623f-087e-46f1-b05a-37126da59730",
+            "nama": "Ni Gusti Ayu Putu Gitamila Sari, S. Pd",
+            "judul_video": "https://drive.google.com/file/d/12QebVAdZ1F-caCqaO2dmXYSROzbI8OaA/view?usp=drivesdk",
+            "nomor_urut": 31
+        },
+        {
+            "id": "9121ba0c-8369-4767-94f5-03035967c18c",
+            "nama": "NI WAYAN YUSTIKASARI",
+            "judul_video": "https://drive.google.com/file/d/1gv1yGYJ4lRctmZHrJ8kqLA9lR6zi3yFk/view?usp=sharing",
+            "nomor_urut": 32
+        },
+        {
+            "id": "4b298f7d-fa11-4068-96c6-fa29e56a13a5",
+            "nama": "I GUSTI PUTU ADI YUDHA",
+            "judul_video": "https://drive.google.com/file/d/1WOMmdOuc-QK7BUQyDWnIykooeYE2x4Qa/view?usp=sharing",
+            "nomor_urut": 33
+        },
+        {
+            "id": "1fd91ec4-99cb-496f-a2ad-ca15c55eca79",
+            "nama": "Ni Luh Priskila Yanti",
+            "judul_video": "https://drive.google.com/file/d/15yw0pgXLvbz076Yo4GYFpF8BQeo1ySfy/view?usp=sharing",
+            "nomor_urut": 34
+        },
+        {
+            "id": "28af9586-4061-4439-b223-9c5a5980454e",
+            "nama": "Ni Ketut Sukartini, S.Pd",
+            "judul_video": "https://youtu.be/Y2whAX5kZS4?si=90D5L2kK7q8GgmSN",
+            "nomor_urut": 35
+        },
+        {
+            "id": "5608b08e-e9b8-4ef6-b844-5e360c05b42d",
+            "nama": "I MADE YUDI AMBARA",
+            "judul_video": "https://drive.google.com/file/d/17DSX6HpC_PbOZppdW7RhVf5Wv6vbrkFe/view?usp=sharing",
+            "nomor_urut": 36
+        },
+        {
+            "id": "c4fd3e1e-16ae-47f2-abcd-5f0c7c31996a",
+            "nama": "Ni Gusti Ayu Rosita Cahyanti",
+            "judul_video": "https://drive.google.com/file/d/1oDlfYHGzlepd-VYZVt3KEekPJh4KmMJR/view?usp=drivesdk",
+            "nomor_urut": 37
+        },
+        {
+            "id": "40b2f770-7a65-4a72-ba49-05faf8ab9bcc",
+            "nama": "NI MADE RATNADI, S.Pd",
+            "judul_video": "https://drive.google.com/file/d/15QKBfpLLJ0q6QoEEzaafKJ_UPLD17iT-/view?usp=drivesdk",
+            "nomor_urut": 38
+        },
+        {
+            "id": "d11c3d76-544d-47d2-9649-ffbcbfeb11ec",
+            "nama": "Luh Gede Mareta Indah Wulandari",
+            "judul_video": "https://drive.google.com/file/d/1tjBRzE9BF_ds2oO_okCVtGSMPb0gi8gV/view?usp=drivesdk",
+            "nomor_urut": 39
+        },
+        {
+            "id": "9c2cd357-dd0b-470b-a39c-dc6e9e7c0485",
+            "nama": "NI PUTU PRATIWI BHASKARA,S.Pd.",
+            "judul_video": "https://drive.google.com/file/d/1Zk3UY5B-flDEhkZRxFj3Na5p_VVSHJjN/view?usp=sharing",
+            "nomor_urut": 40
+        },
+        {
+            "id": "dbe3ca0a-6495-451f-9b7f-f0b41983836d",
+            "nama": "Ni Putu Depa Rusnindya Santhi",
+            "judul_video": "https://drive.google.com/drive/folders/1A-fjo9s6-c3ANeL3uGFl424dDswuSja3?usp=drive_link",
+            "nomor_urut": 41
+        },
+        {
+            "id": "9c2b60f2-4bd0-497d-bae3-c9db5a756375",
+            "nama": "NI PUTU PUTRI SETIA UTAMI",
+            "judul_video": "https://drive.google.com/file/d/1pJ67VKVkPhXYOo9RMhMGu0cqcTIEOeRp/view?usp=drivesdk",
+            "nomor_urut": 42
+        },
+        {
+            "id": "3f9f3d5d-eb0f-4f31-91e1-3ea5e9694688",
+            "nama": "NI PUTU EKA SUMARYANI",
+            "judul_video": "https://drive.google.com/file/d/1ucSnCDjcJxm_AWPrO_4W1NEkoYvW2k_6/view?usp=sharing",
+            "nomor_urut": 43
+        },
+        {
+            "id": "802feb86-83af-47a4-ac41-0ad74d3d4b77",
+            "nama": "Sulthon Aulia",
+            "judul_video": "https://drive.google.com/file/d/1JyILEzQxnf2Bm1pyICGeV6AAcl0QEwlN/view?usp=drivesdk",
+            "nomor_urut": 44
+        },
+        {
+            "id": "64bf20b2-2be2-49a7-8ce9-bc50ffa29c2c",
+            "nama": "Ni Putu Pratiwi Bhaskara, S.Pd.",
+            "judul_video": "https://drive.google.com/file/d/1lXoIw_OyF5v7AKP--pfuEMk_2UfeQTaF/view?usp=sharing",
+            "nomor_urut": 45
+        },
+        {
+            "id": "8bcfa572-04e2-4bbc-a1dd-cb573d35068c",
+            "nama": "Ida Ayu Putu Gde Wiardani",
+            "judul_video": "https://www.instagram.com/reel/DZwe4iFxUaE/?igsh=MWNoaG9vcWtweGQxcw==",
+            "nomor_urut": 46
+        },
+        {
+            "id": "17eab12c-966c-483c-bcad-a7d438577425",
+            "nama": "AWANISUL HUDUNI",
+            "judul_video": "https://drive.google.com/file/d/1pnvI7TNJMklLTQdKaF_jzIUdeUuW5xsq/view?usp=drivesdk",
+            "nomor_urut": 47
+        },
+        {
+            "id": "f73c8b80-2363-4cea-a0cc-234a159c32d7",
+            "nama": "NI MADE ARCANI MAHARANI PUTRI",
+            "judul_video": "https://drive.google.com/file/d/1FrRit8df6WY4PL3XwUqlCw6UAT6jOq6b/view?usp=drivesdk",
+            "nomor_urut": 48
+        },
+        {
+            "id": "b0f1e567-ffcd-43c2-8128-cf884080da2b",
+            "nama": "Ni Nyoman Purwantini",
+            "judul_video": "https://drive.google.com/file/d/1sOuqYx3WcGTQAQCTNdSfoSuM_9qo6mTG/view?usp=drivesdk",
+            "nomor_urut": 49
+        },
+        {
+            "id": "033b1ad5-c963-432c-ae25-f4c518c46fe2",
+            "nama": "Ni Made Sita Rahayu",
+            "judul_video": "https://drive.google.com/drive/folders/11qGWgi9NZdzDUl0gBx85cAIOAqP8KAP_?usp=sharing",
+            "nomor_urut": 50
+        },
+        {
+            "id": "f97d7e4c-99d8-4b7a-9678-b520af91bb97",
+            "nama": "Ni Made Lelik Nariati",
+            "judul_video": "https://drive.google.com/file/d/1linQZkKscszCFeJB6HS_6BJdtxNHBqWZ/view?usp=drivesdk",
+            "nomor_urut": 51
+        },
+        {
+            "id": "d3a79a0e-1aa8-4828-b7cc-e0edb68e1d38",
+            "nama": "Keyko Yori Cristiano",
+            "judul_video": "https://drive.google.com/file/d/1mwFomycv2EkJbJX0-6H6jSz8H9xLVidN/view?usp=drivesdk",
+            "nomor_urut": 52
+        },
+        {
+            "id": "c977a50d-2410-48ab-8797-5bdb73a21e40",
+            "nama": "Ni Komang Indah Diantari",
+            "judul_video": "https://drive.google.com/drive/folders/1ZU13-1IPar1hQ-p0hyZPTJyDwFNPCyGe",
+            "nomor_urut": 53
+        },
+        {
+            "id": "0b93d5dd-0e76-4455-9579-958fbc48529b",
+            "nama": "I GUSTI GDE MANIK ANANTA WIBAWA",
+            "judul_video": "https://drive.google.com/file/d/1nLmPNrHX51Fgvo0RK3zco2STA5Me0Cld/view?usp=sharing",
+            "nomor_urut": 54
+        },
+        {
+            "id": "eee916d9-daa6-4444-b7f9-2a98bf30ed12",
+            "nama": "Ni Nyoman Ariestini, S.Pd",
+            "judul_video": "https://drive.google.com/file/d/1Itu6opbTrg-kmt-PTU-kc2YEQ-_TTUGP/view?usp=drivesdk",
+            "nomor_urut": 55
+        }
+    ],
+    "juri": [
+        {
+            "id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "nama": "I Komang Dika Pradnyanta"
+        }
+    ],
+    "nilai": [
+        {
+            "peserta_id": "a953167d-2998-4880-80c8-68a9a4cec2b3",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "a953167d-2998-4880-80c8-68a9a4cec2b3",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "a953167d-2998-4880-80c8-68a9a4cec2b3",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "a953167d-2998-4880-80c8-68a9a4cec2b3",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "a953167d-2998-4880-80c8-68a9a4cec2b3",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "4ccbd884-2b38-4506-bbbf-d2c8870a78ff",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "4ccbd884-2b38-4506-bbbf-d2c8870a78ff",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "4ccbd884-2b38-4506-bbbf-d2c8870a78ff",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 50.0
+        },
+        {
+            "peserta_id": "4ccbd884-2b38-4506-bbbf-d2c8870a78ff",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "4ccbd884-2b38-4506-bbbf-d2c8870a78ff",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "e0c3774b-2126-42de-bb29-a8ed431f5143",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "e0c3774b-2126-42de-bb29-a8ed431f5143",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "e0c3774b-2126-42de-bb29-a8ed431f5143",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 50.0
+        },
+        {
+            "peserta_id": "e0c3774b-2126-42de-bb29-a8ed431f5143",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "e0c3774b-2126-42de-bb29-a8ed431f5143",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "e7f9bb5a-ac7c-4102-90d9-dde1901a4277",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "e7f9bb5a-ac7c-4102-90d9-dde1901a4277",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "e7f9bb5a-ac7c-4102-90d9-dde1901a4277",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "e7f9bb5a-ac7c-4102-90d9-dde1901a4277",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "e7f9bb5a-ac7c-4102-90d9-dde1901a4277",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "e1dec6cb-985e-41ca-999a-50f9626117ea",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "e1dec6cb-985e-41ca-999a-50f9626117ea",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "e1dec6cb-985e-41ca-999a-50f9626117ea",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 50.0
+        },
+        {
+            "peserta_id": "e1dec6cb-985e-41ca-999a-50f9626117ea",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "e1dec6cb-985e-41ca-999a-50f9626117ea",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "810db176-b543-41bf-aabd-886e2b205401",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "810db176-b543-41bf-aabd-886e2b205401",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "810db176-b543-41bf-aabd-886e2b205401",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "810db176-b543-41bf-aabd-886e2b205401",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "810db176-b543-41bf-aabd-886e2b205401",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "70170289-f726-4859-ba59-7e0dfc7ee3b4",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "70170289-f726-4859-ba59-7e0dfc7ee3b4",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "70170289-f726-4859-ba59-7e0dfc7ee3b4",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "70170289-f726-4859-ba59-7e0dfc7ee3b4",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "70170289-f726-4859-ba59-7e0dfc7ee3b4",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "ba8e54ac-0b36-4b64-94af-ae0a19897b23",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "ba8e54ac-0b36-4b64-94af-ae0a19897b23",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "ba8e54ac-0b36-4b64-94af-ae0a19897b23",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "ba8e54ac-0b36-4b64-94af-ae0a19897b23",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "ba8e54ac-0b36-4b64-94af-ae0a19897b23",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "36883688-185c-48d5-acaf-72153aec0710",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "36883688-185c-48d5-acaf-72153aec0710",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "36883688-185c-48d5-acaf-72153aec0710",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "36883688-185c-48d5-acaf-72153aec0710",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "36883688-185c-48d5-acaf-72153aec0710",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "f0ccda90-dc81-4864-bb0e-aeee59537a78",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "f0ccda90-dc81-4864-bb0e-aeee59537a78",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "f0ccda90-dc81-4864-bb0e-aeee59537a78",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "f0ccda90-dc81-4864-bb0e-aeee59537a78",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "f0ccda90-dc81-4864-bb0e-aeee59537a78",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "364e527f-f871-4ea9-bf92-c082b67a1130",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "364e527f-f871-4ea9-bf92-c082b67a1130",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "364e527f-f871-4ea9-bf92-c082b67a1130",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 65.0
+        },
+        {
+            "peserta_id": "364e527f-f871-4ea9-bf92-c082b67a1130",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "364e527f-f871-4ea9-bf92-c082b67a1130",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "a560d266-826d-4128-b768-2ef5ce02570a",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "a560d266-826d-4128-b768-2ef5ce02570a",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "a560d266-826d-4128-b768-2ef5ce02570a",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "a560d266-826d-4128-b768-2ef5ce02570a",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "a560d266-826d-4128-b768-2ef5ce02570a",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "7095cec5-ecac-4c04-b74c-eec267c899cf",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "7095cec5-ecac-4c04-b74c-eec267c899cf",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "7095cec5-ecac-4c04-b74c-eec267c899cf",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "7095cec5-ecac-4c04-b74c-eec267c899cf",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "7095cec5-ecac-4c04-b74c-eec267c899cf",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "65827380-382f-4771-b592-18f507df67cc",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "65827380-382f-4771-b592-18f507df67cc",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "65827380-382f-4771-b592-18f507df67cc",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "65827380-382f-4771-b592-18f507df67cc",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "65827380-382f-4771-b592-18f507df67cc",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "1d6e254e-df75-43e8-981a-917d82801764",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "1d6e254e-df75-43e8-981a-917d82801764",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "1d6e254e-df75-43e8-981a-917d82801764",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "1d6e254e-df75-43e8-981a-917d82801764",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 78.0
+        },
+        {
+            "peserta_id": "1d6e254e-df75-43e8-981a-917d82801764",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "b3a88bd2-4db2-4d3d-8d78-10791916fe72",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "b3a88bd2-4db2-4d3d-8d78-10791916fe72",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 73.0
+        },
+        {
+            "peserta_id": "b3a88bd2-4db2-4d3d-8d78-10791916fe72",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "b3a88bd2-4db2-4d3d-8d78-10791916fe72",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "b3a88bd2-4db2-4d3d-8d78-10791916fe72",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "2ddff2e0-297f-461b-a58d-60a6142cdebf",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "2ddff2e0-297f-461b-a58d-60a6142cdebf",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "2ddff2e0-297f-461b-a58d-60a6142cdebf",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 95.0
+        },
+        {
+            "peserta_id": "2ddff2e0-297f-461b-a58d-60a6142cdebf",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "2ddff2e0-297f-461b-a58d-60a6142cdebf",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "2c5122e7-a87b-44e3-925d-14309f872b15",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "2c5122e7-a87b-44e3-925d-14309f872b15",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "2c5122e7-a87b-44e3-925d-14309f872b15",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "2c5122e7-a87b-44e3-925d-14309f872b15",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 50.0
+        },
+        {
+            "peserta_id": "2c5122e7-a87b-44e3-925d-14309f872b15",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "bd30fb26-7664-485d-96a2-12dfa0b1b192",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "bd30fb26-7664-485d-96a2-12dfa0b1b192",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "bd30fb26-7664-485d-96a2-12dfa0b1b192",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "bd30fb26-7664-485d-96a2-12dfa0b1b192",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "bd30fb26-7664-485d-96a2-12dfa0b1b192",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "69a227ff-0744-48c4-bcfa-a04553803149",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "69a227ff-0744-48c4-bcfa-a04553803149",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "69a227ff-0744-48c4-bcfa-a04553803149",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "69a227ff-0744-48c4-bcfa-a04553803149",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "69a227ff-0744-48c4-bcfa-a04553803149",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "f8b2d4ba-e280-4f0d-98e5-373a3df38f97",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "952b784e-f3f7-42bf-aca0-9ccded360552",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "f8b2d4ba-e280-4f0d-98e5-373a3df38f97",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "74110a91-1062-4c8d-b507-0eeb1894cca6",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "f8b2d4ba-e280-4f0d-98e5-373a3df38f97",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "a27dd9a7-2f36-4c0e-abe4-f1cac9be5546",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "f8b2d4ba-e280-4f0d-98e5-373a3df38f97",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "9710a870-db90-4e17-aeea-abb27a044d6e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "f8b2d4ba-e280-4f0d-98e5-373a3df38f97",
+            "juri_id": "1c2f9be9-9ba9-42cb-89ad-1ad09057bdc4",
+            "kriteria_id": "d0adf918-708d-434b-a58f-018e0dfc1f81",
+            "skor": 80.0
+        }
+    ]
+}

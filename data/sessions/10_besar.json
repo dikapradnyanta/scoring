@@ -1,0 +1,1437 @@
+{
+    "rubrik": [
+        {
+            "id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "nama": "Estetika & Kualitas",
+            "bobot_persen": 25.0
+        },
+        {
+            "id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "nama": "Kreativitas & Orisinalitas",
+            "bobot_persen": 20.0
+        },
+        {
+            "id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "nama": "Kualitas Audio",
+            "bobot_persen": 15.0
+        },
+        {
+            "id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "nama": "Storytelling",
+            "bobot_persen": 30.0
+        },
+        {
+            "id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "nama": "kesesuaian tema",
+            "bobot_persen": 10.0
+        }
+    ],
+    "peserta": [
+        {
+            "id": "4060756d-9e6c-4c97-bff8-101df26d3cf0",
+            "nama": "Ni Wayan Linda Jayanthi",
+            "judul_video": "https://drive.google.com/file/d/1Tg7QK10bB9Vzipn6WvTjyOH12jU4m-RE/view?usp=sharing",
+            "nomor_urut": 1
+        },
+        {
+            "id": "3501cd5c-e010-466f-90e7-da8b1e007ab8",
+            "nama": "I MADE KRISNA BAYU",
+            "judul_video": "https://www.facebook.com/share/v/1BLCcTQzVn/",
+            "nomor_urut": 2
+        },
+        {
+            "id": "9a41e0ef-ad88-482c-968a-8d0e43bf4b05",
+            "nama": "Ni Made Anggina",
+            "judul_video": "https://drive.google.com/file/d/1VDotEBtWp8CLfUb4iyJKekmSVuVEA1sH/view?usp=drivesdk",
+            "nomor_urut": 3
+        },
+        {
+            "id": "8eac2940-4760-419e-914d-43fcf90550b4",
+            "nama": "Ni Putu Dian Primasari, S.Pd., M.Pd.",
+            "judul_video": "https://drive.google.com/file/d/1wBfBu6a93e1f_YnA1jKfvEWQNn1fmWeU/view?usp=drivesdk",
+            "nomor_urut": 4
+        },
+        {
+            "id": "7fdc31aa-ca8f-4ffd-8dce-f11175c58363",
+            "nama": "I Nyoman Riawan, S.Pd., M.Pd.",
+            "judul_video": "https://drive.google.com/file/d/17KGsc2JbhHNL0aB2sykg8UWtn1hdxKds/view?usp=drivesdk",
+            "nomor_urut": 5
+        },
+        {
+            "id": "b6418fcb-1bdc-433a-ab93-fca77ff104ea",
+            "nama": "I WAYAN ARI ARDI WIRAWAN, S.Pd",
+            "judul_video": "https://drive.google.com/file/d/10Xb0CtONQRTnE67CkCmLB18UgK6rAiaW/view?usp=sharing",
+            "nomor_urut": 6
+        },
+        {
+            "id": "821a0df7-8214-4341-8ed5-79de84b2b39b",
+            "nama": "Ni Wayan Sekarini, S.Pd.",
+            "judul_video": "https://drive.google.com/file/d/1CPU_Qrl2QmbEVR4znvgNpIjGwh2iTVM5/view?usp=drivesdk",
+            "nomor_urut": 7
+        },
+        {
+            "id": "f3d22cc1-3620-47c3-b87a-2799cc4d9750",
+            "nama": "Luh Gede Mareta Indah Wulandari",
+            "judul_video": "https://drive.google.com/file/d/1tjBRzE9BF_ds2oO_okCVtGSMPb0gi8gV/view?usp=drivesdk",
+            "nomor_urut": 8
+        },
+        {
+            "id": "f056df25-25b5-4837-a842-fd5a057afce9",
+            "nama": "Ni Made Lelik Nariati",
+            "judul_video": "https://drive.google.com/file/d/1linQZkKscszCFeJB6HS_6BJdtxNHBqWZ/view?usp=drivesdk",
+            "nomor_urut": 9
+        },
+        {
+            "id": "a2f63af7-e6bc-484f-9baa-fa5216999668",
+            "nama": "Ni Wayan Yustikasari, S.Pd.",
+            "judul_video": "https://drive.google.com/file/d/1IfcKZKghW0Kf5Ke2jRmheBfnLEPo3cgg/view?usp=drivesdk",
+            "nomor_urut": 10
+        },
+        {
+            "id": "71702501-bd28-4568-8966-148f3e54f891",
+            "nama": "I MADE YUDI AMBARA",
+            "judul_video": "https://drive.google.com/file/d/1E4OmUr_mosF0aObDCnO1LslFf9qhQJFy/view?usp=sharing",
+            "nomor_urut": 11
+        },
+        {
+            "id": "0fbac2e6-eab3-4460-9854-59217cef6d1a",
+            "nama": "Ni Nyoman Renayanti, S.Pd",
+            "judul_video": "https://drive.google.com/file/d/1YwxdYAaMT3_cjFgkZPBXlCyfoWTbtoV2/view?usp=sharing",
+            "nomor_urut": 12
+        },
+        {
+            "id": "95e962cb-5f32-4a62-8eb6-902854e7c042",
+            "nama": "Desak Komang Ratih Andayani",
+            "judul_video": "https://drive.google.com/file/d/1_PjS1_8ihsYn-Uc53_xqGMCABqZ0fdMv/view?usp=sharing",
+            "nomor_urut": 13
+        },
+        {
+            "id": "a3e7b849-1715-4fe0-b9fa-f8b6e3106265",
+            "nama": "I PUTU GRANTIKA YASA",
+            "judul_video": "https://drive.google.com/file/d/1UIkse3zCkpWI_0Zzs9RUlSR_jxQHuK0X/view?usp=drivesdk",
+            "nomor_urut": 14
+        },
+        {
+            "id": "c7cec7eb-bc26-493f-a758-db1aeae42319",
+            "nama": "Ni Luh Priskila Yanti",
+            "judul_video": "https://drive.google.com/file/d/15yw0pgXLvbz076Yo4GYFpF8BQeo1ySfy/view?usp=sharing",
+            "nomor_urut": 15
+        },
+        {
+            "id": "23d898ed-b9c3-437f-a4d6-8944404e42be",
+            "nama": "Ayu Agustini",
+            "judul_video": "https://drive.google.com/file/d/1H6ikuItuhX_5otlqYBKbFpK1ap8MwAg_/view?usp=sharing",
+            "nomor_urut": 16
+        },
+        {
+            "id": "da8399e7-e4fd-41dd-af18-80b11bf5280f",
+            "nama": "I Wayan Suadra",
+            "judul_video": "https://drive.google.com/drive/folders/19WRFP4f6dybgXXV4C-ruR20jH-MXUyT8",
+            "nomor_urut": 17
+        },
+        {
+            "id": "98811437-e122-4a57-a51f-eb24694c2253",
+            "nama": "Ni Ketut Sukartini, S.Pd",
+            "judul_video": "https://youtu.be/Y2whAX5kZS4?si=lfg-cptfAWczclTK",
+            "nomor_urut": 18
+        },
+        {
+            "id": "9a91b2bc-dba6-4739-9210-60e90e3d9ce3",
+            "nama": "LUH ARI PARWATI",
+            "judul_video": "https://drive.google.com/file/d/1K2rUjCMShz4FNqntSyushD_6UBl6G8fE/view?usp=sharing",
+            "nomor_urut": 19
+        },
+        {
+            "id": "18391445-21cc-4313-9a08-463d84aafb29",
+            "nama": "Luh Putu Sukmadewi, S.Pd",
+            "judul_video": "https://drive.google.com/file/d/1GBn7UPlpZ7PUfupla0j6lMn5YAdXMyxF/view?usp=sharing",
+            "nomor_urut": 20
+        },
+        {
+            "id": "b3faa809-6daf-4a24-85e7-ad7d6497a951",
+            "nama": "Ni Gusti Ayu Putu Gitamila Sari, S. Pd",
+            "judul_video": "https://drive.google.com/file/d/1Vqskdqd93MkT4GmTPTEXhKufL7QjbR55/view?usp=drive_link",
+            "nomor_urut": 21
+        },
+        {
+            "id": "1b0bb2f6-4f5f-465b-ac86-11f752368249",
+            "nama": "NI PUTU PRATIWI BHASKARA, S.Pd.",
+            "judul_video": "https://drive.google.com/file/d/1MUN_bEbwsQu04lz078CzKKIm6ONAnXvd/view?usp=drivesdk",
+            "nomor_urut": 22
+        },
+        {
+            "id": "05556cb4-e56f-48b7-8548-254d65f0ea7f",
+            "nama": "NI PUTU EKA SUMARYANI",
+            "judul_video": "https://drive.google.com/file/d/18XpJ8lgyDXB6jvbuqMSK_SLBGk7zOtMl/view?usp=sharing",
+            "nomor_urut": 23
+        },
+        {
+            "id": "15e087f6-ae25-4df8-baaa-cd82610c20be",
+            "nama": "NI GUSTI AYU PUTU DIANI,S.Pd.SD",
+            "judul_video": "https://drive.google.com/file/d/1ePruXPA_RtJ4ygnrD9tI_TMI3lprDryo/view?usp=drivesdk",
+            "nomor_urut": 24
+        },
+        {
+            "id": "8885c3bb-f461-472f-a3e0-aea857f27166",
+            "nama": "I Wayan Ayu Pramesti Putri, S.Pd",
+            "judul_video": "https://drive.google.com/file/d/1LejMtR_wwxinckBeo3a8fA4IoVYB7oPE/view?usp=sharing",
+            "nomor_urut": 25
+        },
+        {
+            "id": "7c711890-ca72-4e94-a74a-7f76fd6b92c9",
+            "nama": "Keyko Yori Cristiano",
+            "judul_video": "https://drive.google.com/file/d/1mwFomycv2EkJbJX0-6H6jSz8H9xLVidN/view?usp=drivesdk",
+            "nomor_urut": 26
+        },
+        {
+            "id": "92515a89-7c07-4559-bfee-99845e6deb5b",
+            "nama": "I Gusti Gde Manik Ananta Wibawa",
+            "judul_video": "https://drive.google.com/file/d/1nLmPNrHX51Fgvo0RK3zco2STA5Me0Cld/view?usp=sharing",
+            "nomor_urut": 27
+        },
+        {
+            "id": "75a19633-a8b4-44ba-a770-66d599c1fc31",
+            "nama": "Ida Ayu Putu Gde Wiardani",
+            "judul_video": "https://youtu.be/jTCssesEcPg?si=Nlu3Q7RJKlLjCWaE",
+            "nomor_urut": 28
+        },
+        {
+            "id": "4f78d6a7-0ae8-40d3-a894-f924da2a3a01",
+            "nama": "I PUTU JULIARTHAWAN",
+            "judul_video": "https://drive.google.com/file/d/1lOsTChXE2-FTWg-yqQUczxTaamH4T17e/view?usp=drive_link",
+            "nomor_urut": 29
+        },
+        {
+            "id": "fa1c9660-8e68-4e44-8336-bf5375407fdf",
+            "nama": "Ni Luh Made Sari Rahayu Mirahadi",
+            "judul_video": "https://drive.google.com/file/d/1hqH1MX4lAEvry9DNYx4lMVi6XdUSU3TT/view?usp=sharing",
+            "nomor_urut": 30
+        },
+        {
+            "id": "af7a3a53-e213-44c1-a556-04543059b566",
+            "nama": "Ni Made Erma Supriyanthi, S.Pd",
+            "judul_video": "https://drive.google.com/drive/folders/1WRkr3Kq77jYXzvTufm0G-j3wk1c61yaD?usp=sharing",
+            "nomor_urut": 31
+        },
+        {
+            "id": "c06cb765-af88-4ed1-a7b2-aa013233d6f8",
+            "nama": "Ni Putu Cening Meindari Putri, S.Pd",
+            "judul_video": "https://drive.google.com/file/d/1UuMtThob7ZuhcUIvMD3bXVJIS-U8uhQL/view?usp=drive_link",
+            "nomor_urut": 32
+        },
+        {
+            "id": "48b8e3e5-6f57-4c45-9e1e-d942ebb946f6",
+            "nama": "Ni Putu Depa Rusnindya Santhi",
+            "judul_video": "https://drive.google.com/drive/folders/1p6r4wJjYmlOF3KU_mslvQVk_F-WmwhiV?usp=drive_link",
+            "nomor_urut": 33
+        },
+        {
+            "id": "e6c57ac9-9fe2-4f09-a25b-0b99aec3aa69",
+            "nama": "Ni Luh Putu Nika Yuni Antini, S.Pd",
+            "judul_video": "https://drive.google.com/file/d/1bJ5Zw6Iatw6OPlOBOtz5Si2ir1il8qCG/view?usp=drivesdk",
+            "nomor_urut": 34
+        },
+        {
+            "id": "ed20873e-3dce-4aad-966b-331773bbe92d",
+            "nama": "Anak Agung Sagung Intan Dwicahyani",
+            "judul_video": "https://drive.google.com/file/d/14993TbBE1QKZl3-WoLff2btVIjSI53Pj/view?usp=drivesdk",
+            "nomor_urut": 35
+        }
+    ],
+    "juri": [
+        {
+            "id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "nama": "I Komang Dika Pradnyanta"
+        }
+    ],
+    "nilai": [
+        {
+            "peserta_id": "4060756d-9e6c-4c97-bff8-101df26d3cf0",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "4060756d-9e6c-4c97-bff8-101df26d3cf0",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "4060756d-9e6c-4c97-bff8-101df26d3cf0",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "4060756d-9e6c-4c97-bff8-101df26d3cf0",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "4060756d-9e6c-4c97-bff8-101df26d3cf0",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 100.0
+        },
+        {
+            "peserta_id": "4060756d-9e6c-4c97-bff8-101df26d3cf0",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 5.0
+        },
+        {
+            "peserta_id": "9a41e0ef-ad88-482c-968a-8d0e43bf4b05",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "9a41e0ef-ad88-482c-968a-8d0e43bf4b05",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "9a41e0ef-ad88-482c-968a-8d0e43bf4b05",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "9a41e0ef-ad88-482c-968a-8d0e43bf4b05",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "9a41e0ef-ad88-482c-968a-8d0e43bf4b05",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "9a41e0ef-ad88-482c-968a-8d0e43bf4b05",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "8eac2940-4760-419e-914d-43fcf90550b4",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "8eac2940-4760-419e-914d-43fcf90550b4",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "8eac2940-4760-419e-914d-43fcf90550b4",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "8eac2940-4760-419e-914d-43fcf90550b4",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "8eac2940-4760-419e-914d-43fcf90550b4",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "8eac2940-4760-419e-914d-43fcf90550b4",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "7fdc31aa-ca8f-4ffd-8dce-f11175c58363",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "7fdc31aa-ca8f-4ffd-8dce-f11175c58363",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "7fdc31aa-ca8f-4ffd-8dce-f11175c58363",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "7fdc31aa-ca8f-4ffd-8dce-f11175c58363",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "7fdc31aa-ca8f-4ffd-8dce-f11175c58363",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "7fdc31aa-ca8f-4ffd-8dce-f11175c58363",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 5.0
+        },
+        {
+            "peserta_id": "b6418fcb-1bdc-433a-ab93-fca77ff104ea",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "b6418fcb-1bdc-433a-ab93-fca77ff104ea",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "b6418fcb-1bdc-433a-ab93-fca77ff104ea",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "b6418fcb-1bdc-433a-ab93-fca77ff104ea",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "b6418fcb-1bdc-433a-ab93-fca77ff104ea",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "b6418fcb-1bdc-433a-ab93-fca77ff104ea",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 5.0
+        },
+        {
+            "peserta_id": "821a0df7-8214-4341-8ed5-79de84b2b39b",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "821a0df7-8214-4341-8ed5-79de84b2b39b",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "821a0df7-8214-4341-8ed5-79de84b2b39b",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "821a0df7-8214-4341-8ed5-79de84b2b39b",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "821a0df7-8214-4341-8ed5-79de84b2b39b",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "821a0df7-8214-4341-8ed5-79de84b2b39b",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "f3d22cc1-3620-47c3-b87a-2799cc4d9750",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "f3d22cc1-3620-47c3-b87a-2799cc4d9750",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "f3d22cc1-3620-47c3-b87a-2799cc4d9750",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "f3d22cc1-3620-47c3-b87a-2799cc4d9750",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "f3d22cc1-3620-47c3-b87a-2799cc4d9750",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "f3d22cc1-3620-47c3-b87a-2799cc4d9750",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "f056df25-25b5-4837-a842-fd5a057afce9",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "f056df25-25b5-4837-a842-fd5a057afce9",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "f056df25-25b5-4837-a842-fd5a057afce9",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "f056df25-25b5-4837-a842-fd5a057afce9",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "f056df25-25b5-4837-a842-fd5a057afce9",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "f056df25-25b5-4837-a842-fd5a057afce9",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 5.0
+        },
+        {
+            "peserta_id": "a2f63af7-e6bc-484f-9baa-fa5216999668",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "a2f63af7-e6bc-484f-9baa-fa5216999668",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "a2f63af7-e6bc-484f-9baa-fa5216999668",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "a2f63af7-e6bc-484f-9baa-fa5216999668",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "a2f63af7-e6bc-484f-9baa-fa5216999668",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "a2f63af7-e6bc-484f-9baa-fa5216999668",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "0fbac2e6-eab3-4460-9854-59217cef6d1a",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 90.0
+        },
+        {
+            "peserta_id": "0fbac2e6-eab3-4460-9854-59217cef6d1a",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "0fbac2e6-eab3-4460-9854-59217cef6d1a",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "0fbac2e6-eab3-4460-9854-59217cef6d1a",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "0fbac2e6-eab3-4460-9854-59217cef6d1a",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "0fbac2e6-eab3-4460-9854-59217cef6d1a",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "95e962cb-5f32-4a62-8eb6-902854e7c042",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "95e962cb-5f32-4a62-8eb6-902854e7c042",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "95e962cb-5f32-4a62-8eb6-902854e7c042",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "95e962cb-5f32-4a62-8eb6-902854e7c042",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "95e962cb-5f32-4a62-8eb6-902854e7c042",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "95e962cb-5f32-4a62-8eb6-902854e7c042",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "a3e7b849-1715-4fe0-b9fa-f8b6e3106265",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "a3e7b849-1715-4fe0-b9fa-f8b6e3106265",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "a3e7b849-1715-4fe0-b9fa-f8b6e3106265",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "a3e7b849-1715-4fe0-b9fa-f8b6e3106265",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "a3e7b849-1715-4fe0-b9fa-f8b6e3106265",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "a3e7b849-1715-4fe0-b9fa-f8b6e3106265",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "c7cec7eb-bc26-493f-a758-db1aeae42319",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "c7cec7eb-bc26-493f-a758-db1aeae42319",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "c7cec7eb-bc26-493f-a758-db1aeae42319",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "c7cec7eb-bc26-493f-a758-db1aeae42319",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "c7cec7eb-bc26-493f-a758-db1aeae42319",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "c7cec7eb-bc26-493f-a758-db1aeae42319",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "23d898ed-b9c3-437f-a4d6-8944404e42be",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "23d898ed-b9c3-437f-a4d6-8944404e42be",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "23d898ed-b9c3-437f-a4d6-8944404e42be",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "23d898ed-b9c3-437f-a4d6-8944404e42be",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "23d898ed-b9c3-437f-a4d6-8944404e42be",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "23d898ed-b9c3-437f-a4d6-8944404e42be",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 5.0
+        },
+        {
+            "peserta_id": "da8399e7-e4fd-41dd-af18-80b11bf5280f",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 78.0
+        },
+        {
+            "peserta_id": "da8399e7-e4fd-41dd-af18-80b11bf5280f",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "da8399e7-e4fd-41dd-af18-80b11bf5280f",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "da8399e7-e4fd-41dd-af18-80b11bf5280f",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "da8399e7-e4fd-41dd-af18-80b11bf5280f",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "da8399e7-e4fd-41dd-af18-80b11bf5280f",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 5.0
+        },
+        {
+            "peserta_id": "98811437-e122-4a57-a51f-eb24694c2253",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 50.0
+        },
+        {
+            "peserta_id": "98811437-e122-4a57-a51f-eb24694c2253",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 50.0
+        },
+        {
+            "peserta_id": "98811437-e122-4a57-a51f-eb24694c2253",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 50.0
+        },
+        {
+            "peserta_id": "98811437-e122-4a57-a51f-eb24694c2253",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 50.0
+        },
+        {
+            "peserta_id": "98811437-e122-4a57-a51f-eb24694c2253",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 50.0
+        },
+        {
+            "peserta_id": "98811437-e122-4a57-a51f-eb24694c2253",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "9a91b2bc-dba6-4739-9210-60e90e3d9ce3",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "9a91b2bc-dba6-4739-9210-60e90e3d9ce3",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "9a91b2bc-dba6-4739-9210-60e90e3d9ce3",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "9a91b2bc-dba6-4739-9210-60e90e3d9ce3",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "9a91b2bc-dba6-4739-9210-60e90e3d9ce3",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "9a91b2bc-dba6-4739-9210-60e90e3d9ce3",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "18391445-21cc-4313-9a08-463d84aafb29",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "18391445-21cc-4313-9a08-463d84aafb29",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "18391445-21cc-4313-9a08-463d84aafb29",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "18391445-21cc-4313-9a08-463d84aafb29",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "18391445-21cc-4313-9a08-463d84aafb29",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "18391445-21cc-4313-9a08-463d84aafb29",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "b3faa809-6daf-4a24-85e7-ad7d6497a951",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "b3faa809-6daf-4a24-85e7-ad7d6497a951",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "b3faa809-6daf-4a24-85e7-ad7d6497a951",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "b3faa809-6daf-4a24-85e7-ad7d6497a951",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "b3faa809-6daf-4a24-85e7-ad7d6497a951",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "b3faa809-6daf-4a24-85e7-ad7d6497a951",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "1b0bb2f6-4f5f-465b-ac86-11f752368249",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "1b0bb2f6-4f5f-465b-ac86-11f752368249",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "1b0bb2f6-4f5f-465b-ac86-11f752368249",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "1b0bb2f6-4f5f-465b-ac86-11f752368249",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "1b0bb2f6-4f5f-465b-ac86-11f752368249",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "1b0bb2f6-4f5f-465b-ac86-11f752368249",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "05556cb4-e56f-48b7-8548-254d65f0ea7f",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "05556cb4-e56f-48b7-8548-254d65f0ea7f",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "05556cb4-e56f-48b7-8548-254d65f0ea7f",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "05556cb4-e56f-48b7-8548-254d65f0ea7f",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "05556cb4-e56f-48b7-8548-254d65f0ea7f",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "05556cb4-e56f-48b7-8548-254d65f0ea7f",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 5.0
+        },
+        {
+            "peserta_id": "15e087f6-ae25-4df8-baaa-cd82610c20be",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "15e087f6-ae25-4df8-baaa-cd82610c20be",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "15e087f6-ae25-4df8-baaa-cd82610c20be",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "15e087f6-ae25-4df8-baaa-cd82610c20be",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "15e087f6-ae25-4df8-baaa-cd82610c20be",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "15e087f6-ae25-4df8-baaa-cd82610c20be",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "8885c3bb-f461-472f-a3e0-aea857f27166",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "8885c3bb-f461-472f-a3e0-aea857f27166",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "8885c3bb-f461-472f-a3e0-aea857f27166",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "8885c3bb-f461-472f-a3e0-aea857f27166",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "8885c3bb-f461-472f-a3e0-aea857f27166",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "8885c3bb-f461-472f-a3e0-aea857f27166",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "7c711890-ca72-4e94-a74a-7f76fd6b92c9",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "7c711890-ca72-4e94-a74a-7f76fd6b92c9",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "7c711890-ca72-4e94-a74a-7f76fd6b92c9",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "7c711890-ca72-4e94-a74a-7f76fd6b92c9",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "7c711890-ca72-4e94-a74a-7f76fd6b92c9",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "7c711890-ca72-4e94-a74a-7f76fd6b92c9",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 5.0
+        },
+        {
+            "peserta_id": "92515a89-7c07-4559-bfee-99845e6deb5b",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "92515a89-7c07-4559-bfee-99845e6deb5b",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "92515a89-7c07-4559-bfee-99845e6deb5b",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 95.0
+        },
+        {
+            "peserta_id": "92515a89-7c07-4559-bfee-99845e6deb5b",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "92515a89-7c07-4559-bfee-99845e6deb5b",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "92515a89-7c07-4559-bfee-99845e6deb5b",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "75a19633-a8b4-44ba-a770-66d599c1fc31",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 50.0
+        },
+        {
+            "peserta_id": "75a19633-a8b4-44ba-a770-66d599c1fc31",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 50.0
+        },
+        {
+            "peserta_id": "75a19633-a8b4-44ba-a770-66d599c1fc31",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 50.0
+        },
+        {
+            "peserta_id": "75a19633-a8b4-44ba-a770-66d599c1fc31",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 50.0
+        },
+        {
+            "peserta_id": "75a19633-a8b4-44ba-a770-66d599c1fc31",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 50.0
+        },
+        {
+            "peserta_id": "75a19633-a8b4-44ba-a770-66d599c1fc31",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "4f78d6a7-0ae8-40d3-a894-f924da2a3a01",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "4f78d6a7-0ae8-40d3-a894-f924da2a3a01",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "4f78d6a7-0ae8-40d3-a894-f924da2a3a01",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "4f78d6a7-0ae8-40d3-a894-f924da2a3a01",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "4f78d6a7-0ae8-40d3-a894-f924da2a3a01",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "4f78d6a7-0ae8-40d3-a894-f924da2a3a01",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "fa1c9660-8e68-4e44-8336-bf5375407fdf",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "fa1c9660-8e68-4e44-8336-bf5375407fdf",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "fa1c9660-8e68-4e44-8336-bf5375407fdf",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "fa1c9660-8e68-4e44-8336-bf5375407fdf",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "fa1c9660-8e68-4e44-8336-bf5375407fdf",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "fa1c9660-8e68-4e44-8336-bf5375407fdf",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "af7a3a53-e213-44c1-a556-04543059b566",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "af7a3a53-e213-44c1-a556-04543059b566",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "af7a3a53-e213-44c1-a556-04543059b566",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 70.0
+        },
+        {
+            "peserta_id": "af7a3a53-e213-44c1-a556-04543059b566",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "af7a3a53-e213-44c1-a556-04543059b566",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "af7a3a53-e213-44c1-a556-04543059b566",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "c06cb765-af88-4ed1-a7b2-aa013233d6f8",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "c06cb765-af88-4ed1-a7b2-aa013233d6f8",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "c06cb765-af88-4ed1-a7b2-aa013233d6f8",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 60.0
+        },
+        {
+            "peserta_id": "c06cb765-af88-4ed1-a7b2-aa013233d6f8",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "c06cb765-af88-4ed1-a7b2-aa013233d6f8",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "c06cb765-af88-4ed1-a7b2-aa013233d6f8",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "48b8e3e5-6f57-4c45-9e1e-d942ebb946f6",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "48b8e3e5-6f57-4c45-9e1e-d942ebb946f6",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "48b8e3e5-6f57-4c45-9e1e-d942ebb946f6",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "48b8e3e5-6f57-4c45-9e1e-d942ebb946f6",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "48b8e3e5-6f57-4c45-9e1e-d942ebb946f6",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "48b8e3e5-6f57-4c45-9e1e-d942ebb946f6",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 5.0
+        },
+        {
+            "peserta_id": "e6c57ac9-9fe2-4f09-a25b-0b99aec3aa69",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "e6c57ac9-9fe2-4f09-a25b-0b99aec3aa69",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "e6c57ac9-9fe2-4f09-a25b-0b99aec3aa69",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "e6c57ac9-9fe2-4f09-a25b-0b99aec3aa69",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 75.0
+        },
+        {
+            "peserta_id": "e6c57ac9-9fe2-4f09-a25b-0b99aec3aa69",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "e6c57ac9-9fe2-4f09-a25b-0b99aec3aa69",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        },
+        {
+            "peserta_id": "71702501-bd28-4568-8966-148f3e54f891",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "cb0fd4fa-7728-4df2-be07-3047a3ff5d7f",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "71702501-bd28-4568-8966-148f3e54f891",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "af92ecff-2af7-4b6e-8887-e389cb9f5d2e",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "71702501-bd28-4568-8966-148f3e54f891",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "3ce759eb-9ea5-4c24-b590-b7f819ddf192",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "71702501-bd28-4568-8966-148f3e54f891",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "6cad767f-027c-484d-bbe2-43f41e448d3c",
+            "skor": 85.0
+        },
+        {
+            "peserta_id": "71702501-bd28-4568-8966-148f3e54f891",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "f172628e-b46f-4383-acd0-41f5e277dc9c",
+            "skor": 80.0
+        },
+        {
+            "peserta_id": "71702501-bd28-4568-8966-148f3e54f891",
+            "juri_id": "989a27d0-5647-4910-8a33-6cc2d2a3ea05",
+            "kriteria_id": "PENGURANGAN",
+            "skor": 0.0
+        }
+    ]
+}
